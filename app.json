@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "routine-avatar",
+    "slug": "routine-avatar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "routine-avatar",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
