@@ -8,6 +8,9 @@
     "scheme": "routine-avatar",
     "plugins": [
       "expo-router"
-    ]
+    ],
+    "web": {
+      "bundler": "metro"
+    }
   }
 }
